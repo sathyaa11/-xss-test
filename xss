@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>XSS Test Page</h1>
+
+<script>
+alert(document.domain);
+</script>
+
+</body>
+</html>
